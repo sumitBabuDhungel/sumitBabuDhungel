@@ -22,3 +22,5 @@ Successfully completed the Network Security course.
 - IPsec VPN
 - Zone-Based Policy Firewall
 
+![Cisco Network Security Badge](assets/network-security.png)
+
