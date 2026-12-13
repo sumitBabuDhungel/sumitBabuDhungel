@@ -1,16 +1,24 @@
-## Hi there 👋
 
-<!--
-**sumitBabuDhungel/sumitBabuDhungel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🏆 Certifications
+
+### Cisco Networking Academy – Network Security
+
+Successfully completed the Network Security course.
+
+- **Provider:** Cisco Networking Academy
+- **Issued:** December 3, 2026
+- **Credential:** Verified Digital Badge
+
+🔗 [Verify my certificate on Credly](https://www.credly.com/badges/d01d7cab-2f82-4dc2-b9ef-9e60f14b8fd0)
+
+### Skills Learned
+- Network Security Fundamentals
+- Cisco Router Security
+- AAA Authentication
+- Access Control Lists (ACLs)
+- Cisco ASA Firewall
+- IPsec VPN
+- Zone-Based Policy Firewall
+
